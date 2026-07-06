@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heat Pump &amp; Mini Split Installation Boulder CO | MESA</title>
+  <meta name="description" content="Boulder heat pump &amp; ductless mini split installation. Replace your AC &amp; furnace, qualify for federal, state &amp; Xcel rebates. Licensed installers. Call 827-650-7157.">
+  <meta property="og:title" content="Heat Pump &amp; Mini Split Installation Boulder CO | MESA">
+  <meta property="og:description" content="Boulder heat pump &amp; ductless mini split installation. Replace your AC &amp; furnace and stack federal, state &amp; Xcel rebates. Licensed installers serving Boulder County.">
+  <meta property="og:image" content="assets/heat-pump-mini-split.png">
+  <style>
+    :root {
+      --ink: #100f10;
+      --black: #090909;
+      --black-2: #161313;
+      --cream: #f5f1ea;
+      --paper: #fffdf8;
+      --red: #e31d2b;
+      --red-dark: #b91520;
+      --gold: #f1ad24;
+      --muted: #6e6966;
+      --line: #ded8ce;
+      --white: #ffffff;
+      --shadow: 0 22px 55px rgba(0, 0, 0, .2);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--cream); line-height: 1.5; }
+    body.has-scrolled .floating-call { transform: translateY(0); }
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea { font: inherit; }
+    img { max-width: 100%; display: block; }
+
+    .container { width: min(1120px, calc(100% - 36px)); margin: 0 auto; }
+
+    .topbar {
+      background: var(--white);
+      color: var(--ink);
+      border-bottom: 1px solid rgba(0,0,0,.08);
+      box-shadow: 0 8px 24px rgba(0,0,0,.08);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .topbar-inner { min-height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { display: inline-flex; align-items: center; }
+    .brand img { width: 158px; height: auto; display: block; }
+    .top-actions { display: flex; align-items: center; gap: 12px; font-size: 13px; color: var(--ink); font-weight: 900; }
+    .top-actions a { color: var(--red); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 0;
+      border-radius: 8px;
+      cursor: pointer;
+      min-height: 44px;
+      padding: 0 20px;
+      font-weight: 800;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--red); color: var(--white); box-shadow: 0 12px 24px rgba(227,29,43,.26); }
+    .btn-primary:hover { background: var(--red-dark); }
+    .btn-dark { background: var(--black); color: var(--white); }
+
+    .hero {
+      background:
+        radial-gradient(circle at 0 0, rgba(227,29,43,.2), transparent 24%),
+        linear-gradient(135deg, rgba(11,11,11,.98), rgba(25,18,18,.96));
+      color: var(--white);
+      padding: 58px 0 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("assets/heat-pump-mini-split.png");
+      background-size: cover;
+      background-position: center;
+      opacity: .32;
+      filter: saturate(.9) contrast(1.08);
+    }
+
+    .hero-grid { position: relative; display: grid; grid-template-columns: 1.05fr .86fr; gap: 52px; align-items: start; padding-bottom: 36px; }
+    .eyebrow { color: var(--red); font-size: 11px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 14px; }
+    .dark-section .eyebrow, .hero .eyebrow, .final-cta .eyebrow { color: var(--gold); }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 700px; margin-bottom: 18px; font-size: clamp(42px, 7vw, 74px); line-height: .92; letter-spacing: -.055em; }
+    h2 { font-size: clamp(30px, 4vw, 48px); line-height: 1.02; letter-spacing: -.045em; margin-bottom: 18px; }
+    h3 { font-size: 21px; line-height: 1.15; letter-spacing: -.025em; margin-bottom: 9px; }
+    .hero-copy { max-width: 650px; color: rgba(255,255,255,.84); font-size: 18px; margin-bottom: 24px; }
+
+    .check-list {
+      display: grid;
+      gap: 8px 18px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      padding: 0;
+      margin: 0 0 24px;
+      list-style: none;
+      color: rgba(255,255,255,.9);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .check-list li:before, .ticks li:before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--red);
+      display: inline-block;
+      margin-right: 8px;
+      transform: translateY(-1px);
+    }
+
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+
+    .quote-card {
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      padding: 24px;
+      border: 1px solid rgba(0,0,0,.08);
+    }
+
+    .quote-card h2 { font-size: 22px; letter-spacing: -.035em; margin-bottom: 6px; }
+    .quote-card p { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+    .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .field { display: grid; gap: 5px; }
+    .field.full { grid-column: 1 / -1; }
+    label { color: #383433; font-size: 12px; font-weight: 800; }
+    input, textarea { width: 100%; border: 1px solid #ddd4ca; background: var(--white); border-radius: 7px; min-height: 42px; padding: 10px 12px; color: var(--ink); outline: 0; }
+    textarea { min-height: 92px; resize: vertical; }
+    input:focus, textarea:focus { border-color: var(--red); box-shadow: 0 0 0 3px rgba(227,29,43,.12); }
+    .fine-print { display: block; color: var(--muted); font-size: 11px; margin-top: 10px; text-align: center; }
+    .form-message { display: none; margin-top: 12px; padding: 10px 12px; border-radius: 7px; background: #f1faf3; color: #1e6f34; font-size: 13px; font-weight: 800; }
+    .quote-card.is-submitted .form-message { display: block; }
+
+    .trust-row { position: relative; background: rgba(0,0,0,.46); border-top: 1px solid rgba(255,255,255,.1); border-bottom: 1px solid rgba(255,255,255,.1); }
+    .trust-inner { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; padding: 16px 0; color: rgba(255,255,255,.82); font-size: 12px; font-weight: 900; }
+    .alert-strip { position: relative; background: var(--red); color: var(--white); text-align: center; font-weight: 900; padding: 12px 18px; font-size: 14px; }
+
+    section { padding: 72px 0; }
+    .section-head { max-width: 730px; margin-bottom: 28px; }
+    .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+    .section-head p { color: var(--muted); }
+
+    .reviews { background: var(--cream); }
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .review-card, .benefit-card, .license-card, .work-card, .assurance-card { border-radius: 10px; border: 1px solid var(--line); }
+    .review-card { background: var(--paper); padding: 22px; box-shadow: 0 10px 28px rgba(0,0,0,.06); }
+    .stars { color: var(--gold); letter-spacing: 1px; margin-bottom: 12px; }
+    .review-card p { color: #403b38; font-size: 14px; }
+    .reviewer { font-size: 12px; color: var(--muted); font-weight: 800; }
+
+    .story { background: var(--paper); }
+    .story-grid { display: grid; grid-template-columns: .95fr 1fr; gap: 54px; align-items: center; }
+    .image-card { min-height: 345px; border-radius: 10px; overflow: hidden; background: var(--black); position: relative; box-shadow: 0 18px 42px rgba(0,0,0,.16); }
+    .image-card:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(0,0,0,0) 48%, rgba(0,0,0,.76) 100%),
+        url("assets/heat-pump-mini-split.png");
+      background-size: cover;
+      background-position: center;
+      opacity: 1;
+    }
+    .image-card:after { content: attr(data-caption); position: absolute; inset: auto 24px 24px; color: rgba(255,255,255,.68); font-size: 12px; font-weight: 700; }
+    .image-card.service-photo:before { background-image: linear-gradient(180deg, rgba(0,0,0,0) 48%, rgba(0,0,0,.76) 100%), url("assets/heat-pump-service.png"); }
+    .story-copy p { color: #4b4542; }
+
+    .thumb-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-top: 44px; }
+    .thumb {
+      min-height: 112px;
+      border-radius: 7px;
+      overflow: hidden;
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      align-items: end;
+      color: var(--white);
+      text-align: center;
+      background-image: url("assets/heat-pump-mini-split.png");
+      background-size: cover;
+      background-position: center;
+      border: 1px solid rgba(255,255,255,.08);
+    }
+    .thumb:before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.05) 35%, rgba(0,0,0,.86) 100%); z-index: -1; }
+    .thumb span { width: 100%; padding: 10px 8px; font-size: 11px; font-weight: 800; }
+    .thumb-outdoor { background-image: url("assets/outdoor-unit.png"); }
+    .thumb-multi { background-image: url("assets/heat-pump-mini-split.png"); }
+    .thumb-lineset { background-image: url("assets/refrigerant-gauges.png"); }
+    .thumb-thermostat { background-image: url("assets/thermostat-setup.png"); }
+
+    .dark-section { background: #090909; color: var(--white); }
+    .dark-section .section-head p { color: rgba(255,255,255,.68); }
+    .benefits { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .benefit-card { background: #181414; border-color: rgba(255,255,255,.08); padding: 22px; color: rgba(255,255,255,.82); }
+    .benefit-icon { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: rgba(227,29,43,.18); color: var(--gold); margin-bottom: 16px; font-weight: 900; }
+    .benefit-card h3 { color: var(--white); font-size: 17px; }
+    .benefit-card p { font-size: 13px; margin: 0; }
+
+    .comparison { background: var(--paper); }
+    .comparison-table { width: 100%; border-collapse: separate; border-spacing: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 9px; background: var(--white); box-shadow: 0 10px 26px rgba(0,0,0,.05); }
+    .comparison-table th, .comparison-table td { padding: 17px 18px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font-size: 14px; }
+    .comparison-table th { background: var(--black); color: var(--white); font-size: 13px; }
+    .comparison-table tr:last-child td { border-bottom: 0; }
+    .comparison-table td:first-child { font-weight: 900; color: #292524; width: 26%; }
+    .comparison-table .win { color: #1e6f34; font-weight: 800; background: #f1faf3; }
+
+    .licenses { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-top: 28px; }
+    .license-card { min-width: 160px; background: #171313; color: rgba(255,255,255,.72); border-color: rgba(255,255,255,.12); padding: 18px 16px; text-align: center; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+    .license-card.featured { border-color: rgba(241,173,36,.75); box-shadow: 0 0 0 1px rgba(241,173,36,.18) inset; }
+    .license-card strong { display: block; color: var(--white); margin-bottom: 4px; font-size: 12px; }
+
+    .pricing { background: var(--cream); }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+    .tab { border: 1px solid var(--line); background: var(--white); color: var(--ink); padding: 10px 14px; border-radius: 99px; cursor: pointer; font-size: 12px; font-weight: 900; }
+    .tab.active { background: var(--black); color: var(--white); border-color: var(--black); }
+    .service-panel { display: grid; grid-template-columns: .82fr 1fr; gap: 30px; align-items: stretch; }
+    .panel-card { background: var(--paper); border: 1px solid rgba(0,0,0,.08); border-radius: 10px; padding: 30px; box-shadow: 0 12px 34px rgba(0,0,0,.08); }
+    .ticks { list-style: none; margin: 16px 0 22px; padding: 0; display: grid; gap: 9px; color: #47413e; font-size: 14px; }
+    .price { margin: 20px 0; font-size: 15px; color: var(--muted); font-weight: 800; }
+    .price strong { color: var(--ink); font-size: 30px; letter-spacing: -.04em; }
+
+    .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .work-card { overflow: hidden; }
+    .work-photo { height: 132px; background: #160f10; position: relative; }
+    .work-photo:before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(180deg, rgba(0,0,0,.02), rgba(0,0,0,.34)), url("assets/heat-pump-mini-split.png"); background-size: cover; background-position: center; opacity: 1; }
+    .work-photo.south-boulder:before { background-image: linear-gradient(180deg, rgba(0,0,0,.02), rgba(0,0,0,.34)), url("assets/whole-home-heat-pump.png"); }
+    .work-photo.old-town-louisville:before { background-image: linear-gradient(180deg, rgba(0,0,0,.02), rgba(0,0,0,.34)), url("assets/heat-pump-mini-split.png"); }
+    .work-photo.lafayette:before { background-image: linear-gradient(180deg, rgba(0,0,0,.02), rgba(0,0,0,.34)), url("assets/outdoor-unit.png"); }
+    .work-photo.gunbarrel:before { background-image: linear-gradient(180deg, rgba(0,0,0,.02), rgba(0,0,0,.34)), url("assets/heat-pump-repair.png"); }
+    .work-photo.superior:before { background-image: linear-gradient(180deg, rgba(0,0,0,.02), rgba(0,0,0,.34)), url("assets/thermostat-setup.png"); }
+    .work-photo.broomfield:before { background-image: linear-gradient(180deg, rgba(0,0,0,.02), rgba(0,0,0,.34)), url("assets/refrigerant-gauges.png"); }
+    .work-card div:last-child { padding: 14px 16px 16px; background: var(--paper); font-size: 12px; color: var(--muted); }
+    .work-card strong { display: block; color: var(--ink); margin-bottom: 3px; font-size: 13px; }
+
+    .faq-list { max-width: 780px; margin: 0 auto; border-top: 1px solid var(--line); }
+    .faq-item { border-bottom: 1px solid var(--line); }
+    .faq-question { width: 100%; display: flex; justify-content: space-between; gap: 20px; background: transparent; border: 0; color: var(--ink); text-align: left; padding: 20px 0; cursor: pointer; font-weight: 900; }
+    .faq-answer { display: none; color: var(--muted); padding: 0 0 20px; max-width: 650px; }
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-question span:last-child { transform: rotate(45deg); }
+
+    .final-cta { background: linear-gradient(135deg, #090909, #211617); color: var(--white); }
+    .final-cta .section-head p { color: rgba(255,255,255,.68); }
+    .final-grid { display: grid; grid-template-columns: .9fr 1fr; gap: 28px; align-items: stretch; }
+    .assurance-card { background: #171313; border-color: rgba(255,255,255,.1); padding: 30px; color: rgba(255,255,255,.78); }
+    .assurance-card h3 { color: var(--white); font-size: 30px; margin-bottom: 20px; }
+    .mini-list { display: grid; gap: 16px; margin-bottom: 24px; }
+    .mini-list div { display: grid; gap: 3px; }
+    .mini-list strong { color: var(--white); }
+    .mini-list span { font-size: 13px; color: rgba(255,255,255,.65); }
+
+    .floating-call { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: rgba(9,9,9,.96); border-top: 1px solid rgba(255,255,255,.1); padding: 12px 18px; transform: translateY(100%); transition: transform .25s ease; box-shadow: 0 -16px 34px rgba(0,0,0,.25); }
+    .floating-call .btn { width: min(460px, 100%); margin: 0 auto; display: flex; box-shadow: 0 14px 34px rgba(0,0,0,.28); }
+
+    footer { background: #080808; color: rgba(255,255,255,.65); text-align: center; padding: 34px 18px 86px; font-size: 13px; }
+    .footer-logo { width: 168px; margin: 0 auto 14px; }
+    footer a { color: var(--white); }
+
+    @media (max-width: 920px) {
+      .hero-grid, .story-grid, .service-panel, .final-grid { grid-template-columns: 1fr; }
+      .reviews-grid, .work-grid { grid-template-columns: repeat(2, 1fr); }
+      .benefits { grid-template-columns: repeat(2, 1fr); }
+      .hero { padding-top: 42px; }
+    }
+
+    @media (max-width: 640px) {
+      .container { width: min(100% - 28px, 1120px); }
+      .topbar-inner { min-height: 54px; }
+      .brand img { width: 132px; }
+      .top-actions { font-size: 12px; }
+      .hero-grid { gap: 28px; }
+      .check-list, .form-grid, .reviews-grid, .benefits, .work-grid, .thumb-row { grid-template-columns: 1fr; }
+      h1 { font-size: clamp(40px, 16vw, 62px); }
+      .trust-inner { gap: 10px 18px; }
+      .trust-inner span { width: 100%; text-align: center; }
+      section { padding: 54px 0; }
+      .comparison-table { display: block; overflow-x: auto; }
+      .faq-question { align-items: center; }
+      .footer-logo { width: 150px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html" aria-label="MESA Plumbing & HVAC home"><img src="assets/mesa_logo_transparent.png" alt="MESA Plumbing & HVAC"></a>
+      <div class="top-actions">
+        <a href="tel:+18276507157">Call <span class="dni-phone">827-650-7157</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Boulder County's Heat Pump &amp; Mini Split Specialists</p>
+          <h1 id="hero-title">Heat Pump &amp; Mini Split Installation in Boulder, CO</h1>
+          <p class="hero-copy">Replace your aging AC and furnace with one efficient system that heats and cools all year, ductless mini split or whole-home air-source heat pump, installed by licensed Boulder pros who handle the rebate paperwork for you.</p>
+          <ul class="check-list" aria-label="Service benefits">
+            <li>Federal, state &amp; Xcel rebates</li>
+            <li>Ductless &amp; ducted systems</li>
+            <li>Licensed &amp; insured</li>
+            <li>Free in-home estimate</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+18276507157">Call <span class="dni-phone">827-650-7157</span></a>
+          </div>
+        </div>
+
+        <form class="quote-card js-quote-form" id="quote" novalidate>
+          <h2>Get a free heat pump estimate</h2>
+          <p>Tell us about your home. We'll call back within 1 business day.</p>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input id="name" name="name" autocomplete="name" placeholder="Jane Smith" required>
+            </div>
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="jane@email.com" required>
+            </div>
+            <div class="field full">
+              <label for="phone">Mobile Number</label>
+              <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="xxx-xxx-xxxx" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" maxlength="12" title="Use format xxx-xxx-xxxx" required>
+            </div>
+            <div class="field full">
+              <label for="problem">What are you looking for?</label>
+              <textarea id="problem" name="problem" placeholder="Single-room mini split, whole-home heat pump, rebates, repair, or service..."></textarea>
+            </div>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%; margin-top:14px">Get My Free Estimate</button>
+          <span class="fine-print">We'll respond within 1 business day. No spam, no robocalls.</span>
+          <div class="form-message" role="status" aria-live="polite">Thanks. Your request is ready for Mesa Plumbing to review.</div>
+        </form>
+      </div>
+      <div class="trust-row">
+        <div class="container trust-inner">
+          <span>Licensed &amp; Insured HVAC</span>
+          <span>4.9&#9733; Google Rated</span>
+          <span>Certified Mini Split Installers</span>
+          <span>Rebate &amp; Tax Credit Help</span>
+          <span>Financing Available</span>
+        </div>
+      </div>
+      <div class="alert-strip">Stack federal tax credits, Colorado state &amp; Xcel Energy rebates, we file the paperwork. Plus a military &amp; first responder discount.</div>
+    </section>
+
+    <section class="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Client reviews</p>
+          <h2 id="reviews-title">What Boulder County homeowners say</h2>
+          <p>Hear from neighbors who switched to a heat pump or added mini split comfort with MESA.</p>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"They replaced our old AC and furnace with a heat pump and walked us through every rebate. Our winter bills dropped and the house is finally even temperature upstairs."</p>
+            <div class="reviewer">Erin S. - South Boulder - AC + furnace to heat pump</div>
+          </article>
+          <article class="review-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Added a three-zone ductless mini split to our 1950s house with no ductwork. Clean install, quiet units, and they handled the Xcel rebate for us."</p>
+            <div class="reviewer">Marcus W. - Louisville, CO - Multi-zone mini split</div>
+          </article>
+          <article class="review-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Our mini split stopped cooling in July. They diagnosed a refrigerant issue same-day and had us running by evening. Honest, fast, fair price."</p>
+            <div class="reviewer">Priya N. - Lafayette, CO - Mini split repair</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" aria-labelledby="explained-title">
+      <div class="container">
+        <div class="story-grid">
+          <div class="image-card" data-caption="Heat pump & mini split installation"></div>
+          <div class="story-copy">
+            <p class="eyebrow">Heat pumps &amp; mini splits, explained</p>
+            <h2 id="explained-title">One system that heats and cools, all year</h2>
+            <p>An air-source heat pump moves heat instead of burning fuel: it cools your home in summer like an AC, then reverses to pull warmth inside during Colorado winters. A ductless mini split does the same with no ductwork, a slim outdoor unit feeds one or more indoor heads, so you get room-by-room comfort and independent zones.</p>
+            <p>For most Boulder County homes, a heat pump can replace both the AC and the furnace. Modern cold-climate models keep heating efficiently well below freezing, and zoning means you stop paying to condition rooms no one is using.</p>
+            <p>Boulder is in the middle of a major electrification push, and that means real money on the table: federal tax credits, Colorado state rebates, and Xcel Energy incentives can stack on a qualifying install. We size the system, handle the rebate paperwork, and tell you straight whether ductless, ducted, or a hybrid setup fits your home.</p>
+            <a class="btn btn-dark" href="#pricing">View systems &amp; pricing</a>
+          </div>
+        </div>
+        <div class="thumb-row" aria-label="Heat pump service gallery">
+          <div class="thumb"><span>Indoor comfort</span></div>
+          <div class="thumb thumb-outdoor"><span>Outdoor unit</span></div>
+          <div class="thumb thumb-multi"><span>Multi-zone setup</span></div>
+          <div class="thumb thumb-lineset"><span>Line-set service</span></div>
+          <div class="thumb thumb-thermostat"><span>Thermostat setup</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark-section" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Why homeowners switch</p>
+          <h2 id="benefits-title">The benefits of a heat pump</h2>
+          <p>Heating, cooling, lower bills, and rebates, one efficient system replaces two aging ones.</p>
+        </div>
+        <div class="benefits">
+          <article class="benefit-card">
+            <div class="benefit-icon">1</div>
+            <h3>Heat &amp; Cool In One</h3>
+            <p>Cools in summer, heats in winter, retire the AC and furnace and run a single efficient system year-round.</p>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-icon">2</div>
+            <h3>Stack The Rebates</h3>
+            <p>Federal tax credits plus Colorado and Xcel rebates can take thousands off a qualifying install. We file it for you.</p>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-icon">3</div>
+            <h3>Quiet, Zoned Comfort</h3>
+            <p>Ductless mini splits give each room its own setting, no more hot upstairs, cold basement, or noisy blower.</p>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-icon">4</div>
+            <h3>Lower Energy Bills</h3>
+            <p>High-efficiency heat pumps move heat instead of making it, cutting what you spend to stay comfortable.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" aria-labelledby="difference-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Heat pump vs. AC + furnace</p>
+          <h2 id="difference-title">What's the difference?</h2>
+          <p>Replacing aging equipment? Here's how a heat pump compares to a traditional AC-and-furnace setup, an honest breakdown.</p>
+        </div>
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>System factor</th>
+              <th>Heat Pump / Mini Split (Recommended)</th>
+              <th>Traditional AC + Gas Furnace</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Heating &amp; cooling</td><td class="win">Both in one system</td><td>Two separate systems to buy &amp; maintain</td></tr>
+            <tr><td>Efficiency</td><td class="win">Moves heat, far higher efficiency</td><td>Burns fuel; efficiency capped at 100%</td></tr>
+            <tr><td>Rebates &amp; tax credits</td><td class="win">Qualifies for federal, state &amp; Xcel incentives</td><td>Few or no incentives</td></tr>
+            <tr><td>Zoning</td><td class="win">Room-by-room control with ductless</td><td>One thermostat for the whole house</td></tr>
+            <tr><td>Ductwork</td><td class="win">Ductless option needs none</td><td>Requires full duct system</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:18px 0 0; color:var(--muted)">A heat pump isn't the answer for every home, some setups do best with a hybrid heat pump plus backup furnace for the coldest snaps. After a free in-home assessment we'll recommend the system that actually fits your home, climate zone, and budget.</p>
+      </div>
+    </section>
+
+    <section class="dark-section" aria-labelledby="credentials-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Boulder County's electrification pros</p>
+          <h2 id="credentials-title">Licensed, certified, and rebate-ready</h2>
+          <p>MESA is a licensed and insured Colorado HVAC contractor specializing in heat pump and ductless mini split installation across Boulder County, and we know the rebate programs inside out.</p>
+        </div>
+        <div class="licenses">
+          <div class="license-card"><strong>Licensed</strong>CO HVAC Contractor</div>
+          <div class="license-card"><strong>NATE</strong>Certified Technicians</div>
+          <div class="license-card"><strong>A+ Rated</strong>Google &amp; BBB</div>
+          <div class="license-card featured"><strong>Rebate-Approved</strong>Xcel &amp; State Programs</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Pricing</p>
+          <h2 id="pricing-title">Heat pump &amp; mini split options</h2>
+          <p>Click a system to see what's included. All prices start at the listed amount, before rebates, your final quote is confirmed after a free in-home assessment.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Heat pump system options">
+          <button class="tab active" type="button" data-service="single">Single-Zone Mini Split</button>
+          <button class="tab" type="button" data-service="multi">Multi-Zone Mini Split (Most Popular)</button>
+          <button class="tab" type="button" data-service="whole">Whole-Home Heat Pump</button>
+          <button class="tab" type="button" data-service="repair">Repair &amp; Service</button>
+        </div>
+        <div class="service-panel">
+          <div class="image-card service-photo" data-caption="Heat pump service"></div>
+          <article class="panel-card" id="service-panel" aria-live="polite">
+            <h3>Single-Zone Mini Split</h3>
+            <p>One outdoor unit and one indoor head, perfect for an addition, garage, bonus room, or a single space that's always too hot or too cold.</p>
+            <ul class="ticks">
+              <li>Ductless mini split AC + heat in one zone</li>
+              <li>No ductwork required</li>
+              <li>Quiet, high-efficiency inverter system</li>
+              <li>Rebate &amp; tax-credit paperwork handled</li>
+              <li>Licensed install + manufacturer warranty</li>
+            </ul>
+            <div class="price">Starting at <strong>$4,500+</strong></div>
+            <a class="btn btn-primary" href="#quote">Get Free Estimate</a>
+          </article>
+        </div>
+        <p style="margin:18px 0 0; color:var(--muted); font-size:13px">Pricing varies by home size, number of zones, electrical capacity, and equipment selected. Listed prices are before rebates and tax credits, which can significantly lower your net cost. Final quotes are confirmed after a free in-home assessment. Financing available, ask when you book.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Recent work</p>
+          <h2 id="work-title">Heat pump &amp; mini split installs across Boulder County</h2>
+          <p>A sample of systems we've installed in Boulder, Louisville, Lafayette, Superior, Gunbarrel, and Broomfield.</p>
+        </div>
+        <div class="work-grid">
+          <article class="work-card"><div class="work-photo south-boulder"></div><div><strong>South Boulder</strong>AC + furnace replaced with a ducted heat pump.</div></article>
+          <article class="work-card"><div class="work-photo old-town-louisville"></div><div><strong>Old Town Louisville</strong>3-zone ductless mini split, no existing ducts.</div></article>
+          <article class="work-card"><div class="work-photo lafayette"></div><div><strong>Lafayette, CO</strong>Single-zone mini split for a finished garage.</div></article>
+          <article class="work-card"><div class="work-photo gunbarrel"></div><div><strong>Gunbarrel</strong>Cold-climate heat pump with hybrid backup.</div></article>
+          <article class="work-card"><div class="work-photo superior"></div><div><strong>Superior, CO</strong>2-zone mini split for upstairs bedrooms.</div></article>
+          <article class="work-card"><div class="work-photo broomfield"></div><div><strong>Broomfield</strong>Whole-home heat pump + Xcel rebate filing.</div></article>
+        </div>
+        <p style="margin:24px 0 0; text-align:center"><strong>From a single-room mini split to a whole-home heat pump, we size and install it right.</strong><br><em style="color:var(--muted)">Every job starts with a load calculation, not a guess, so your system is matched to your home and our Colorado climate.</em></p>
+      </div>
+    </section>
+
+    <section class="story" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">FAQs</p>
+          <h2 id="faq-title">Heat pump &amp; mini split questions, answered</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-question" type="button"><span>How much does heat pump or mini split installation cost in Boulder?</span><span>+</span></button>
+            <div class="faq-answer">A single-zone ductless mini split typically starts around $4,500, a multi-zone system around $9,500, and a whole-home ducted heat pump from about $12,500. Final cost depends on home size, number of zones, and electrical work. Those numbers are before rebates and tax credits, which can take thousands off, we confirm a flat quote and your estimated incentives after a free in-home assessment.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button"><span>What rebates and tax credits can I get?</span><span>+</span></button>
+            <div class="faq-answer">Qualifying heat pump and mini split installs can stack incentives: a federal tax credit, Colorado state rebates, and Xcel Energy rebates. Combined, these often total thousands of dollars. Programs and amounts change, so we confirm what your specific project qualifies for during your assessment, and we handle the rebate paperwork for you.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button"><span>Do heat pumps work in Colorado winters?</span><span>+</span></button>
+            <div class="faq-answer">Yes. Modern cold-climate heat pumps are designed to heat efficiently well below freezing, far colder than older models could handle. For homes that see extended deep cold, we can install a hybrid setup that pairs the heat pump with a backup furnace so you're always covered.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button"><span>Can a heat pump replace my AC and furnace?</span><span>+</span></button>
+            <div class="faq-answer">In most Boulder County homes, yes. A single heat pump system handles both cooling and heating, so you can retire an aging AC and furnace at once. We run a load calculation to confirm the right capacity before recommending a full replacement versus a hybrid system.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button"><span>What's the difference between a ductless mini split and a ducted heat pump?</span><span>+</span></button>
+            <div class="faq-answer">A ductless mini split uses an outdoor unit connected to one or more wall- or ceiling-mounted indoor heads, no ductwork needed, and each zone is controlled independently. A ducted heat pump uses your home's existing ducts to condition the whole house from one system. Ductless is ideal for older homes, additions, and zoning; ducted is great when you already have good ductwork.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button"><span>How many zones do I need?</span><span>+</span></button>
+            <div class="faq-answer">It depends on your layout and which rooms need conditioning. A single head covers one open area well; multi-zone systems run two to five heads off one outdoor unit for independent room control. We'll map out the right number of zones during your free assessment.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button"><span>How long does installation take?</span><span>+</span></button>
+            <div class="faq-answer">A single-zone mini split is often a one-day install. Multi-zone systems and whole-home ducted heat pumps usually take one to two days depending on electrical work and zone count. We'll give you a clear timeline with your quote.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button"><span>Do you repair existing mini splits, and offer financing?</span><span>+</span></button>
+            <div class="faq-answer">Yes to both. We diagnose and repair mini splits and heat pumps of all major brands, cooling and heating faults, refrigerant, sensors, and electrical. We also offer financing through third-party partners, plus an active-duty military and first responder discount. Just mention it when you book.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" aria-labelledby="final-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Schedule an assessment</p>
+          <h2 id="final-title">Get your free heat pump estimate</h2>
+          <p>Fill out the form and we'll reach out within 1 business day to schedule your free in-home assessment.</p>
+        </div>
+        <div class="final-grid">
+          <form class="quote-card js-quote-form" novalidate>
+            <h2>Get a free heat pump estimate</h2>
+            <p>Tell us about your home. We'll call back within 1 business day.</p>
+            <div class="form-grid">
+              <div class="field full"><label for="bottom-name">Full Name</label><input id="bottom-name" name="name" autocomplete="name" placeholder="Jane Smith" required></div>
+              <div class="field full"><label for="bottom-email">Email Address</label><input id="bottom-email" name="email" type="email" autocomplete="email" placeholder="jane@email.com" required></div>
+              <div class="field full"><label for="bottom-phone">Mobile Number</label><input id="bottom-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="xxx-xxx-xxxx" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" maxlength="12" title="Use format xxx-xxx-xxxx" required></div>
+              <div class="field full"><label for="bottom-problem">What are you looking for?</label><textarea id="bottom-problem" name="problem" placeholder="Single-room mini split, whole-home heat pump, rebates, repair, or service..."></textarea></div>
+            </div>
+            <button class="btn btn-primary" type="submit" style="width:100%; margin-top:14px">Get My Free Estimate</button>
+            <span class="fine-print">We'll respond within 1 business day. No spam, no unwanted calls.</span>
+            <div class="form-message" role="status" aria-live="polite">Thanks. Your request is ready for Mesa Plumbing to review.</div>
+          </form>
+          <aside class="assurance-card">
+            <p class="eyebrow">Why book with MESA</p>
+            <h3>Right-sized systems, and every rebate captured.</h3>
+            <div class="mini-list">
+              <div><strong>Response within 1 business day.</strong><span>A real HVAC pro reviews every request. No call centers, no bots.</span></div>
+              <div><strong>We handle the rebates.</strong><span>Federal, state, and Xcel paperwork filed for you, so you keep the savings.</span></div>
+              <div><strong>Load-calculated, not guessed.</strong><span>We size every system to your home so it runs efficiently and lasts.</span></div>
+              <div><strong>Military &amp; first responder discount.</strong><span>Active duty and first responders save on every install.</span></div>
+            </div>
+            <p style="color:rgba(255,255,255,.72); margin-bottom:10px">Prefer to talk now?</p>
+            <a class="btn btn-primary" href="tel:+18276507157" style="width:100%">Call <span class="dni-phone">827-650-7157</span></a>
+            <p style="color:rgba(255,255,255,.58); font-size:12px; text-align:center; margin:12px 0 0">Mon-Fri 8 AM - 6 PM &bull; Emergency service available</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="floating-call" aria-label="Call Mesa Plumbing">
+    <a class="btn btn-primary" href="tel:+18276507157">Call <span class="dni-phone">827-650-7157</span></a>
+  </div>
+
+  <footer>
+    <img class="footer-logo" src="assets/mesa_logo_transparent.png" alt="MESA Plumbing & HVAC">
+    &copy; 2026 MESA Plumbing &amp; HVAC &middot; Boulder, CO &middot; <a href="tel:+18276507157"><span class="dni-phone">827-650-7157</span></a>
+  </footer>
+
+  <script>
+    const serviceData = {
+      single: {
+        title: "Single-Zone Mini Split",
+        body: "One outdoor unit and one indoor head, perfect for an addition, garage, bonus room, or a single space that's always too hot or too cold.",
+        bullets: ["Ductless mini split AC + heat in one zone", "No ductwork required", "Quiet, high-efficiency inverter system", "Rebate & tax-credit paperwork handled", "Licensed install + manufacturer warranty"],
+        priceLabel: "Starting at",
+        price: "$4,500+"
+      },
+      multi: {
+        title: "Multi-Zone Mini Split",
+        body: "One outdoor unit feeding multiple indoor heads, independent comfort in two to five rooms. The most popular way to cool and heat an older Boulder home without ducts.",
+        bullets: ["2-5 independently controlled zones", "Heats & cools without any ductwork", "Room-by-room temperature control", "Maximizes available rebates & credits", "Clean, low-profile indoor heads"],
+        priceLabel: "Starting at",
+        price: "$9,500+"
+      },
+      whole: {
+        title: "Whole-Home Air-Source Heat Pump",
+        body: "A ducted heat pump that replaces your central AC and furnace, using your existing ductwork to heat and cool the whole house from one efficient system.",
+        bullets: ["Replaces central AC & furnace", "Cold-climate models for Colorado winters", "Uses your existing ductwork", "Optional hybrid backup for deep cold", "Qualifies for the largest rebate stack"],
+        priceLabel: "Starting at",
+        price: "$12,500+"
+      },
+      repair: {
+        title: "Mini Split Repair & Service",
+        body: "Not cooling, not heating, leaking, or throwing error codes? We diagnose and repair all ductless mini split and heat pump brands, usually same week.",
+        bullets: ["Diagnosis of any mini split or heat pump", "Refrigerant, sensor & electrical repairs", "Indoor head cleaning & tune-ups", "All major brands serviced", "Upfront flat-rate repair pricing"],
+        priceLabel: "Service call from",
+        price: "$99+"
+      }
+    };
+
+    const panel = document.querySelector("#service-panel");
+    document.querySelectorAll(".tab").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach((item) => item.classList.remove("active"));
+        tab.classList.add("active");
+        const service = serviceData[tab.dataset.service];
+        panel.innerHTML = `
+          <h3>${service.title}</h3>
+          <p>${service.body}</p>
+          <ul class="ticks">${service.bullets.map((item) => `<li>${item}</li>`).join("")}</ul>
+          <div class="price">${service.priceLabel} <strong>${service.price}</strong></div>
+          <a class="btn btn-primary" href="#quote">Get Free Estimate</a>
+        `;
+      });
+    });
+
+    document.querySelectorAll(".faq-question").forEach((button) => {
+      button.addEventListener("click", () => {
+        const item = button.closest(".faq-item");
+        const shouldOpen = !item.classList.contains("open");
+        document.querySelectorAll(".faq-item").forEach((faq) => faq.classList.remove("open"));
+        if (shouldOpen) item.classList.add("open");
+      });
+    });
+
+    document.querySelectorAll('input[type="tel"]').forEach((input) => {
+      input.addEventListener("input", () => {
+        let digits = input.value.replace(/\D/g, "");
+        if (digits.length === 11 && digits.startsWith("1")) digits = digits.slice(1);
+        digits = digits.slice(0, 10);
+        const parts = [digits.slice(0, 3), digits.slice(3, 6), digits.slice(6, 10)].filter(Boolean);
+        input.value = parts.join("-");
+      });
+    });
+
+    const updateFloatingCall = () => {
+      document.body.classList.toggle("has-scrolled", window.scrollY > 520);
+    };
+    updateFloatingCall();
+    window.addEventListener("scroll", updateFloatingCall, { passive: true });
+
+    document.querySelectorAll(".js-quote-form").forEach((form) => {
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+        form.classList.add("is-submitted");
+      });
+    });
+  </script>
+</body>
+</html>
